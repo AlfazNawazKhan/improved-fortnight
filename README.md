@@ -1,11 +1,4 @@
-# Video Guide: Instagram Post Tutorial for Beginners
-
-**Original Tutorial**: Canva Instagram Post Tutorial for Complete Beginners  
-**Instructor**: Jacqui Naunton (White Deer Graphic Design)
-
----
-
-## 📌 Summary
+# 📌 Summary
 A practical guide to designing high-converting Instagram feed graphics and carousel posts in Canva, focusing on aspect ratio selection, brand consistency, and mobile optimization.
 
 ---
